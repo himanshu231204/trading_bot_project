@@ -1,11 +1,7 @@
 from binance.client import Client
-
-API_KEY = "your_api_key"
-API_SECRET = "your_api_secret"
-
-BASE_URL = "https://testnet.binancefuture.com"
+from config.settings import BINANCE_API_KEY, BINANCE_API_SECRET, API_TESTNET_URL
 
 def get_client():
-    client = Client(API_KEY, API_SECRET)
-    client.FUTURES_URL = BASE_URL
+    client = Client(BINANCE_API_KEY, BINANCE_API_SECRET)
+    client.FUTURES_URL = API_TESTNET_URL
     return client
